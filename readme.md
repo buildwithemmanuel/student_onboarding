@@ -55,7 +55,7 @@ Authorization: Basic <base64_encoded_credentials>
 {
   "student_name": "John Doe",
   "email": "john@example.com",
-  "course": "Pharmaceutical Sciences"
+  "course": "Math"
 }
 ````
 
@@ -181,4 +181,5 @@ paste this text into it, save, and you’re done.
 
 Would you like me to now generate a short **README summary (for GitHub description)** too — like the little text that appears right under the repo name when people visit your GitHub page?
 ```
+
 A custom WordPress plugin providing a REST API for student onboarding, email notifications, and activity logging, built with full hooks, filters, and error handling.
